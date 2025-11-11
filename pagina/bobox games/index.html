@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los 10 Mejores Juegos de Guerra Realista en Roblox</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #2f2f2f;
+            color: #ddd;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #232323;
+            padding: 40px;
+            text-align: center;
+            border-bottom: 3px solid #555;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #aaa;
+            font-size: 1.2em;
+        }
+
+        /* Estilo de la lista de juegos */
+        .game-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px;
+        }
+
+        /* Estilo de cada juego */
+        .game {
+            background-color: #333;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+
+        .game:hover {
+            transform: scale(1.05);
+        }
+
+        .game img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .game-info {
+            padding: 20px;
+            background: #444;
+            border-top: 3px solid #ff5733;
+        }
+
+        .game-info h3 {
+            font-size: 1.5em;
+            margin: 0;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        .game-info p {
+            font-size: 14px;
+            margin-top: 10px;
+            color: #ddd;
+            line-height: 1.5;
+        }
+
+        .game-info a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 20px;
+            background-color: #ff5733;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .game-info a:hover {
+            background-color: #c13b1f;
+        }
+
+        /* Estilos del formulario de sugerencias */
+        .suggestion-form {
+            background-color: #444;
+            padding: 30px;
+            margin: 40px auto;
+            width: 80%;
+            max-width: 800px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .suggestion-form h2 {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .suggestion-form input, .suggestion-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            background-color: #555;
+            color: #fff;
+            border: 1px solid #777;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .suggestion-form button {
+            width: 100%;
+            padding: 15px;
+            background-color: #ff5733;
+            border: none;
+            color: #fff;
+            font-size: 1.1em;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .suggestion-form button:hover {
+            background-color: #c13b1f;
+        }
+
+        .suggestion-form textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        /* Animación del mensaje de éxito */
+        .thank-you-message {
+            display: none;
+            background-color: #28a745;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.2em;
+            margin-top: 30px;
+            animation: fadeIn 2s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Ocultar el formulario una vez enviado */
+        .suggestion-form.hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Los 10 Mejores Juegos de Guerra Realista en Roblox</h1>
+        <p>¡Enfréntate a la batalla en estos épicos juegos de guerra realista en Roblox!</p>
+    </header>
+
+    <div class="game-list">
+        <!-- Top 1 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/easter-war-2.5.jpg" alt="Easter War 2.5">
+            <div class="game-info">
+                <h3>Easter War 2.5</h3>
+                <p>Un juego épico de guerra que ofrece batallas llenas de acción, gráficos detallados y una jugabilidad envolvente.</p>
+                <a href="https://www.roblox.com/games/8765432109/Easter-War-2-5" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Top 2 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/war-simulator.jpg" alt="War Simulator">
+            <div class="game-info">
+                <h3>War Simulator</h3>
+                <p>Un simulador de guerra masivo, donde puedes luchar con unidades de diferentes épocas.</p>
+                <a href="https://www.roblox.com/games/9876543210/War-Simulator" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Top 3 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/military-tycoon.jpg" alt="Military Tycoon">
+            <div class="game-info">
+                <h3>Military Tycoon</h3>
+                <p>Construye tu base militar y compite contra otros jugadores en intensas batallas.</p>
+                <a href="https://www.roblox.com/games/1112233445/Military-Tycoon" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Top 4 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/army-assault.jpg" alt="Army Assault">
+            <div class="game-info">
+                <h3>Army Assault</h3>
+                <p>Una guerra realista entre ejércitos modernos, con tácticas y vehículos militares.</p>
+                <a href="https://www.roblox.com/games/5556667777/Army-Assault" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Top 5 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/combat-warriors.jpg" alt="Combat Warriors">
+            <div class="game-info">
+                <h3>Combat Warriors</h3>
+                <p>Participa en combates cuerpo a cuerpo y lucha por la supremacía en escenarios bélicos.</p>
+                <a href="https://www.roblox.com/games/3344556677/Combat-Warriors" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Top 6 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/warfare-2025.jpg" alt="Warfare 2025">
+            <div class="game-info">
+                <h3>Warfare 2025</h3>
+                <p>Un juego de guerra futurista con armas avanzadas y escenarios de combate intensos.</p>
+                <a href="https://www.roblox.com/games/1234567890/Warfare-2025" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Top 7 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/fps-commando.jpg" alt="FPS Commando">
+            <div class="game-info">
+                <h3>FPS Commando</h3>
+                <p>Enfréntate a soldados rivales en intensos combates de disparos en primera persona.</p>
+                <a href="https://www.roblox.com/games/2345678901/FPS-Commando" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Top 8 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/frontline-assault.jpg" alt="Frontline Assault">
+            <div class="game-info">
+                <h3>Frontline Assault</h3>
+                <p>Un juego de guerra multijugador con batallas de gran escala y combates en terreno abierto.</p>
+                <a href="https://www.roblox.com/games/3456789012/Frontline-Assault" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Top 9 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/tank-battles.jpg" alt="Tank Battles">
+            <div class="game-info">
+                <h3>Tank Battles</h3>
+                <p>Conduce poderosos tanques y combate en épicas batallas de vehículos blindados.</p>
+                <a href="https://www.roblox.com/games/4567890123/Tank-Battles" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Top 10 -->
+        <div class="game">
+            <img src="https://www.robloxscreenshot.com/images/ww2-battlefield.jpg" alt="WW2 Battlefield">
+            <div class="game-info">
+                <h3>WW2 Battlefield</h3>
+                <p>Revive los combates más intensos de la Segunda Guerra Mundial en este juego realista.</p>
+                <a href="https://www.roblox.com/games/5678901234/WW2-Battlefield" target="_blank">Jugar Ahora</a>
+            </div>
+        </div>
+
+        <!-- Aquí van los Top 11 a Top 25 -->
+
+    </div>
+
+    <!-- Formulario de Sugerencias -->
+    <div class="suggestion-form">
+        <h2>💬 ¡Envíanos tus sugerencias!</h2>
+        <form id="suggestion-form" action="https://formspree.io/f/2847532285371088198" method="POST">
+            <input type="text" name="name" placeholder="Tu nombre" required>
+            <input type="email" name="email" placeholder="Tu correo electrónico" required>
+            <textarea name="message" placeholder="Escribe tu sugerencia aquí..." required></textarea>
+            <button type="submit">Enviar Sugerencia</button>
+        </form>
+    </div>
+
+    <!-- Mensaje de Confirmación -->
+    <div class="thank-you-message" id="thank-you-message">
+        ¡Gracias por tu sugerencia! 🙏
+    </div>
+
+    <script>
+        // Script para el formulario
+        document.getElementById('suggestion-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            document.getElementById('suggestion-form').classList.add('hidden');
+            document.getElementById('thank-you-message').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
